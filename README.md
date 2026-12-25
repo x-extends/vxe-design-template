@@ -38,14 +38,15 @@ git clone https://github.com/x-extends/vxe-design-template.git
 cd vxe-design-template
 ```
 
-### 设置镜像源(可忽略)
-```
-npm config set registry https://registry.npmmirror.com
-```
-
 ### 更新依赖
 ```
 npm run update
+```
+
+## 安装 Skill（可忽略）
+
+```
+npx skills add https://github.com/x-extends/vxe-skills --skill vxe-ui-v4
 ```
 
 ### 运行项目
